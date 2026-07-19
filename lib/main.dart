@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:portfolio_app/screens/aboutme.dart';
-import 'package:portfolio_app/screens/education.dart';
 import 'package:portfolio_app/screens/home_page.dart';
+import 'package:portfolio_app/screens/navbar.dart';
 import 'constants/app_colors.dart';
 import 'package:get/get.dart';
 
@@ -32,7 +31,7 @@ class MyApp extends StatelessWidget {
           surface: AppColors.surface,
         ),
       ),
-      home: Education(),
+      home:Navbar(),
     );
   }
 }
